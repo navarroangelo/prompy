@@ -1,0 +1,21 @@
+{
+  "name": "prompy",
+  "version": "0.1.0",
+  "description": "Prompt improvement for Claude Code. Two operating modes injected via SessionStart hook: co-pilot (one-line nudge with approval, default) and auto-pilot (silent rewrite with annotation). Coding-focused with use-case awareness across writing, creative, and strategy. /prompy:prompy gives a full deep-dive report card on demand. /prompy:mode switches modes (auto-pilot | co-pilot | off).",
+  "author": {
+    "name": "Marcel Angelo Navarro",
+    "url": "https://github.com/navarroangelo"
+  },
+  "homepage": "https://github.com/navarroangelo/prompy",
+  "repository": "https://github.com/navarroangelo/prompy",
+  "license": "MIT",
+  "keywords": [
+    "prompts",
+    "prompt-engineering",
+    "improvement",
+    "grading",
+    "co-pilot",
+    "auto-pilot",
+    "productivity"
+  ]
+}

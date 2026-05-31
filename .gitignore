@@ -1,0 +1,13 @@
+.DS_Store
+*.local.md
+.env
+node_modules/
+.vscode/
+.idea/
+*.swp
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo

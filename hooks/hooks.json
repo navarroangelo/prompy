@@ -1,0 +1,16 @@
+{
+  "description": "Prompy — injects co-pilot/auto-pilot behavioral context at SessionStart. The mode is read from PROMPY_MODE env var, then ~/.claude/prompy-mode file, then defaults to co-pilot.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/prompy-context.sh\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
